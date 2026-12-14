@@ -1,6 +1,4 @@
-# CCL Game
-
-CCL 동아리의 브라우저용 3D 철망 테니스 게임입니다.
+# Gridline
 
 ## 실행
 
